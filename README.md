@@ -4,7 +4,9 @@ Explore 10 HappyWan video examples across short stories, action, product ads, UG
 
 Use the examples to plan a scene, understand how references guide the result, and try your first API request through SeeGen AI.
 
-**Get 200 free credits by signing up for SeeGen AI and joining the official Discord. Follow the community’s instructions to claim them.** [Sign up](https://seegen.ai/) 
+Get 200 free credits by **[signing up for SeeGen AI](https://seegen.ai/)** and joining the official Discord. Follow the community’s instructions to claim them.
+
+<img src="./assets/seegen-ai-homepage.jpg" width="750" alt="SeeGen AI">
 
 ## HappyWan at a glance
 
@@ -16,7 +18,10 @@ Use the examples to plan a scene, understand how references guide the result, an
 | References | Up to 70 references advertised in the Playground; check the selected mode for media-specific limits |
 | Output | MP4 with optional generated audio |
 
-Video editing follows the uploaded source’s duration. Check the current model settings and limits in the official resources. [HappyWan Playground](https://seegen.ai/api-playground/happy-wan) · [API documentation](https://seegen.ai/api-docs#happywan)
+Video editing follows the uploaded source’s duration. Check the current model settings and limits in the official resources. 
+- [HappyWan Playground](https://seegen.ai/api-playground/happy-wan)
+- [API documentation](https://seegen.ai/api-docs#happywan)
+- [HappyWan API Youtube Guide](https://youtu.be/h5RsFpzJMfw)
 
 ## Start with a free test
 
