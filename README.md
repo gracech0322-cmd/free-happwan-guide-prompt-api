@@ -4,7 +4,7 @@ Explore 10 HappyWan video examples across short stories, action, product ads, UG
 
 Use the examples to plan a scene, understand how references guide the result, and try your first API request through SeeGen AI.
 
-**Get 200 free credits by signing up for SeeGen AI and joining the official Discord. Follow the community’s instructions to claim them.** [Sign up](https://seegen.ai/) · [Join Discord](https://discord.gg/ew7E5xqsre)
+**Get 200 free credits by signing up for SeeGen AI and joining the official Discord. Follow the community’s instructions to claim them.** [Sign up](https://seegen.ai/) 
 
 ## HappyWan at a glance
 
